@@ -1,0 +1,35 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - label=queue
+    merge_conditions:
+      - check-success=ci
+
+commands_restrictions:
+  - command: queue
+    conditions:
+      - sender=danusatriyo04-rgb
+  - command: dequeue
+    conditions:
+      - sender=danusatriyo04-rgb
+  - command: requeue
+    conditions:
+      - sender=danusatriyo04-rgb
+  - command: refresh
+    conditions:
+      - sender=danusatriyo04-rgb
+  - command: update
+    conditions:
+      - sender=danusatriyo04-rgb
+  - command: rebase
+    conditions:
+      - sender=danusatriyo04-rgb
+  - command: squash
+    conditions:
+      - sender=danusatriyo04-rgb
+  - command: backport
+    conditions:
+      - sender=danusatriyo04-rgb
+  - command: copy
+    conditions:
+      - sender=danusatriyo04-rgb
